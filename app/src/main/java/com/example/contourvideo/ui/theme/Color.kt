@@ -2,10 +2,20 @@ package com.example.contourvideo.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// Dark Theme
+val BackgroundColorDark = Color(0xFF181818)
+val CaptionColorDark = Color(0xFF565656)
+val PrimaryTextColorDark = Color(0xFFFFFFFF)
+val SecondaryTextColorDark = Color(0xFF9C9C9C)
+val InputFieldColorDark = Color(0xFF2A2A2A)
+val PrimaryButtonColorDark = Color(0xFF373737)
+val SecondaryButtonColorDark = Color(0xFF000000)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+// Light Theme
+val BackgroundColorLight = Color(0xFFEAEAEA)
+val CaptionColorLight = Color(0xFFAAAAAA)
+val PrimaryTextColorLight = Color(0xFF565656)
+val SecondaryTextColorLight = Color(0xFF565656)
+val InputFieldColorLight = Color(0xFFFFFFFF)
+val PrimaryButtonColorLight = Color(0xFFA2A2A2)
+val SecondaryButtonColorLight = Color(0xFFD5D5D5)
