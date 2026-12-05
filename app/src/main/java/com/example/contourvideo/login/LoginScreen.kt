@@ -1,6 +1,5 @@
 package com.example.contourvideo.login
 
-import android.widget.Space
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
