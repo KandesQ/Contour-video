@@ -1,5 +1,6 @@
 package com.example.contourvideo.login
 
+import android.widget.Space
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -18,6 +19,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.contourvideo.R
 import com.example.contourvideo.login.components.LogInButton
+import com.example.contourvideo.login.components.LogInWithGoogleButton
 import com.example.contourvideo.login.components.TextInputField
 import com.example.contourvideo.ui.theme.ContourVideoTheme
 import com.example.contourvideo.ui.theme.LocalAppColors
@@ -57,6 +59,11 @@ fun LoginScreen() {
 
         // Log-in with email & password
         LogInButton()
+
+        Spacer(modifier = Modifier.height(20.dp))
+
+        // Log-in with Google account
+        LogInWithGoogleButton()
     }
 }
 
