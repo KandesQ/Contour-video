@@ -1,6 +1,8 @@
 package com.example.contourvideo.login
 
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -15,8 +17,10 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.contourvideo.R
+import com.example.contourvideo.login.components.LogInButton
 import com.example.contourvideo.login.components.TextInputField
 import com.example.contourvideo.ui.theme.ContourVideoTheme
+import com.example.contourvideo.ui.theme.LocalAppColors
 
 
 @Composable
@@ -48,6 +52,11 @@ fun LoginScreen() {
             placeholder = "Enter your password...",
             isSensitiveText = true
         )
+
+        Spacer(modifier = Modifier.height(60.dp))
+
+        // Log-in with email & password
+        LogInButton()
     }
 }
 
@@ -55,6 +64,13 @@ fun LoginScreen() {
 @Composable
 fun LoginScreenPreview() {
     ContourVideoTheme {
-        LoginScreen()
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(color = LocalAppColors.current.backgroundColor)
+                .padding(horizontal = 30.dp)
+        ) {
+            LoginScreen()
+        }
     }
 }
