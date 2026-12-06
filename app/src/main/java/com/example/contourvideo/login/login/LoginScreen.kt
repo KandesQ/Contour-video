@@ -1,4 +1,4 @@
-package com.example.contourvideo.login
+package com.example.contourvideo.login.login
 
 import android.util.Log
 import androidx.compose.foundation.Image
@@ -22,9 +22,9 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.contourvideo.R
-import com.example.contourvideo.login.components.LogInButton
-import com.example.contourvideo.login.components.LogInWithGoogleButton
-import com.example.contourvideo.login.components.TextInputField
+import com.example.contourvideo.login.login.components.LogInButton
+import com.example.contourvideo.login.login.components.LogInWithGoogleButton
+import com.example.contourvideo.login.login.components.TextInputField
 import com.example.contourvideo.ui.theme.ContourVideoTheme
 import com.example.contourvideo.ui.theme.LocalAppColors
 

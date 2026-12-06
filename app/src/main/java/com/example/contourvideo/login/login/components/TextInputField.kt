@@ -1,4 +1,4 @@
-package com.example.contourvideo.login.components
+package com.example.contourvideo.login.login.components
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement

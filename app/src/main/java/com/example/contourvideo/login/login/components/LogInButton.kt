@@ -1,4 +1,4 @@
-package com.example.contourvideo.login.components
+package com.example.contourvideo.login.login.components
 
 import android.util.Log
 import androidx.compose.foundation.background
@@ -12,6 +12,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -20,7 +21,7 @@ import com.example.contourvideo.ui.theme.ContourVideoTheme
 import com.example.contourvideo.ui.theme.LocalAppColors
 
 @Composable
-fun LogInWithGoogleButton(
+fun LogInButton(
     onClick: () -> Unit
 ) {
     val currentAppColors = LocalAppColors.current
@@ -30,25 +31,26 @@ fun LogInWithGoogleButton(
         contentPadding = PaddingValues(
             top = 15.dp,
             bottom = 15.dp,
-            start = 29.dp,
-            end = 29.dp
+            start = 78.dp,
+            end = 78.dp
         ),
         colors = ButtonDefaults.buttonColors(
-            containerColor = currentAppColors.buttonSecondaryColor
+            containerColor = currentAppColors.buttonPrimaryColor
         )
     ) {
         Text(
-            text = "Continue with Google",
+            text = "Log-in",
             fontSize = 14.sp,
-            fontWeight = FontWeight.Light,
-            color = currentAppColors.textSecondaryColor
+            fontWeight = FontWeight.SemiBold,
+            // Both light & dark themes have white "Log-in" text color
+            color = Color.White
         )
     }
 }
 
 @Preview(showBackground = true)
 @Composable
-fun LogInWithGoogleButtonPreview() {
+fun LogInButtonPreview() {
     ContourVideoTheme {
         Column(
             modifier = Modifier
@@ -57,10 +59,10 @@ fun LogInWithGoogleButtonPreview() {
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
-            LogInWithGoogleButton(
+            LogInButton(
                 onClick = {
-                    Log.i("LogInWithGoogleButton", "Preview mode enabled. Using mock onClick() function")
-                    Log.i("LogInWithGoogleButton", "LogInWithGoogleButton clicked")
+                    Log.i("LogInButton", "Preview mode enabled. Using mock onClick() function")
+                    Log.i("LogInButton", "LogInButton clicked")
                 }
             )
         }
