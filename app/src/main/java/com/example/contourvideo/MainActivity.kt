@@ -11,6 +11,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.example.contourvideo.login.login.LoginScreen
+import com.example.contourvideo.login.role_selection.RoleSelectionScreen
 import com.example.contourvideo.ui.theme.ContourVideoTheme
 import com.example.contourvideo.ui.theme.LocalAppColors
 
@@ -29,7 +30,7 @@ class MainActivity : ComponentActivity() {
                             .padding(innerPadding)
                             .padding(horizontal = 30.dp)
                     ) {
-                        LoginScreen()
+                        RoleSelectionScreen()
                     }
                 }
             }
