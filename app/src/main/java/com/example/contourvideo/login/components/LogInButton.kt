@@ -21,14 +21,13 @@ import com.example.contourvideo.ui.theme.ContourVideoTheme
 import com.example.contourvideo.ui.theme.LocalAppColors
 
 @Composable
-fun LogInButton() {
+fun LogInButton(
+    onClick: () -> Unit
+) {
     val currentAppColors = LocalAppColors.current
 
     Button(
-        onClick = {
-            // Handle Log in with email & password here
-            Log.w("LogInButton", "On click function not implemented yet")
-        },
+        onClick = onClick,
         contentPadding = PaddingValues(
             top = 15.dp,
             bottom = 15.dp,
@@ -60,7 +59,12 @@ fun LogInButtonPreview() {
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
-            LogInButton()
+            LogInButton(
+                onClick = {
+                    Log.i("LogInButton", "Preview mode enabled. Using mock onClick() function")
+                    Log.i("LogInButton", "LogInButton clicked")
+                }
+            )
         }
     }
 }

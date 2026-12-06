@@ -20,14 +20,13 @@ import com.example.contourvideo.ui.theme.ContourVideoTheme
 import com.example.contourvideo.ui.theme.LocalAppColors
 
 @Composable
-fun LogInWithGoogleButton() {
+fun LogInWithGoogleButton(
+    onClick: () -> Unit
+) {
     val currentAppColors = LocalAppColors.current
 
     Button(
-        onClick = {
-            // TODO: Handle log-in with Google account here...
-            Log.w("LogInWithGoogleButton", "On click function not implemented")
-        },
+        onClick = onClick,
         contentPadding = PaddingValues(
             top = 15.dp,
             bottom = 15.dp,
@@ -58,7 +57,12 @@ fun LogInWithGoogleButtonPreview() {
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
-            LogInWithGoogleButton()
+            LogInWithGoogleButton(
+                onClick = {
+                    Log.i("LogInWithGoogleButton", "Preview mode enabled. Using mock onClick() function")
+                    Log.i("LogInWithGoogleButton", "LogInWithGoogleButton clicked")
+                }
+            )
         }
     }
 }

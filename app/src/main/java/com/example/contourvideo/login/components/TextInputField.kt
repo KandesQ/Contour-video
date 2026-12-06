@@ -11,10 +11,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.SolidColor
@@ -29,10 +25,14 @@ import com.example.contourvideo.ui.theme.ContourVideoTheme
 import com.example.contourvideo.ui.theme.LocalAppColors
 
 @Composable
-fun TextInputField(caption: String, placeholder: String, isSensitiveText: Boolean = false) {
+fun TextInputField(
+    caption: String,
+    placeholder: String,
+    value: String,
+    onValueChange: (String) -> Unit,
+    isSensitiveText: Boolean = false
+) {
     val currentThemeColors = LocalAppColors.current
-
-    var text by remember { mutableStateOf("") }
 
     Column(
         verticalArrangement = Arrangement.spacedBy(10.dp),
@@ -48,8 +48,8 @@ fun TextInputField(caption: String, placeholder: String, isSensitiveText: Boolea
 
         // Input
         BasicTextField(
-            value = text,
-            onValueChange = { text = it },
+            value = value,
+            onValueChange = onValueChange,
             modifier = Modifier.fillMaxWidth(),
             singleLine = true,
             visualTransformation = if (isSensitiveText) {
@@ -76,7 +76,7 @@ fun TextInputField(caption: String, placeholder: String, isSensitiveText: Boolea
                             vertical = 16.dp
                         )
                 ) {
-                    if (text.isEmpty()) {
+                    if (value.isEmpty()) {
 
                         // Placeholder
                         Text(
@@ -103,7 +103,7 @@ fun TextInputFieldPreview() {
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
-            TextInputField(caption = "E-mail", placeholder = "johndoe@gmail.com")
+            TextInputField(caption = "E-mail", placeholder = "johndoe@gmail.com", value = "username", onValueChange = { })
         }
     }
 }
