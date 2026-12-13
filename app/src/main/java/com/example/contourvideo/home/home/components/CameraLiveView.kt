@@ -49,7 +49,7 @@ fun CameraLiveView(
         // Live view
         // TODO: replace this mock with streaming video
         Image(
-            painter = painterResource(R.drawable.todelete_live_view),
+            painter = painterResource(R.drawable.mock_live_view),
             contentDescription = "Mock Live view from camera",
             modifier = Modifier
                 .fillMaxWidth()
