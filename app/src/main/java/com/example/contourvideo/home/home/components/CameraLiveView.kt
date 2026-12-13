@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -48,14 +49,42 @@ fun CameraLiveView(
     ) {
         // Live view
         // TODO: replace this mock with streaming video
-        Image(
-            painter = painterResource(R.drawable.mock_live_view),
-            contentDescription = "Mock Live view from camera",
+        Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .height(210.dp),
-            contentScale = ContentScale.Crop
-        )
+                .height(210.dp)
+        ) {
+            Image(
+                painter = painterResource(R.drawable.mock_live_view),
+                contentDescription = "Mock Live view from camera",
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(210.dp),
+                contentScale = ContentScale.Crop
+            )
+
+            // Expand button
+            Box(
+                modifier = Modifier
+                    .align(Alignment.BottomEnd)
+                    .padding(end = 16.dp, bottom = 16.dp)
+                    .size(30.dp)
+                    .background(
+                        color = currentAppColors.buttonPrimaryColor,
+                        shape = CircleShape
+                    )
+                    .clickable(onClick = {}),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(
+                    painter = painterResource(R.drawable.ic_expand),
+                    contentDescription = "Expand live view",
+                    tint = currentAppColors.textPrimaryColor,
+                    modifier = Modifier
+                        .size(14.dp)
+                )
+            }
+        }
 
         Spacer(Modifier.height(15.dp))
 
