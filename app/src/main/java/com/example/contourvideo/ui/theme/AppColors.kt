@@ -9,7 +9,8 @@ data class AppColors(
     val textPrimaryColor: Color,
     val textSecondaryColor: Color,
     val buttonPrimaryColor: Color,
-    val buttonSecondaryColor: Color
+    val buttonSecondaryColor: Color,
+    val iconPrimaryColor: Color
 )
 
 val AppColorsDarkTheme = AppColors(
@@ -19,7 +20,8 @@ val AppColorsDarkTheme = AppColors(
     textPrimaryColor = PrimaryTextColorDark,
     textSecondaryColor = SecondaryTextColorDark,
     buttonPrimaryColor = PrimaryButtonColorDark,
-    buttonSecondaryColor = SecondaryButtonColorDark
+    buttonSecondaryColor = SecondaryButtonColorDark,
+    iconPrimaryColor = PrimaryIconColorDark
 )
 
 val AppColorsLightTheme = AppColors(
@@ -29,5 +31,6 @@ val AppColorsLightTheme = AppColors(
     textPrimaryColor = PrimaryTextColorLight,
     textSecondaryColor = SecondaryTextColorLight,
     buttonPrimaryColor = PrimaryButtonColorLight,
-    buttonSecondaryColor = SecondaryButtonColorLight
+    buttonSecondaryColor = SecondaryButtonColorLight,
+    iconPrimaryColor = PrimaryIconColorLight
 )

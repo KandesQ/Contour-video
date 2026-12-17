@@ -25,6 +25,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.contourvideo.home.home.components.add_camera.modal.components.camera_options.CameraOptionSwitch
 import com.example.contourvideo.home.home.components.add_camera.modal.components.TextInputField
+import com.example.contourvideo.home.home.components.add_camera.modal.components.camera_brand.ChooseCameraBrandButton
 import com.example.contourvideo.ui.theme.LocalAppColors
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -84,6 +85,11 @@ fun AddCameraModal(
                 selectedOption = selectedCameraMethod,
                 onSelectedOptionChange = { selectedCameraMethod = it }
             )
+
+            Spacer(Modifier.height(15.dp))
+
+            // Choose camera brand
+            ChooseCameraBrandButton()
         }
     }
 }
