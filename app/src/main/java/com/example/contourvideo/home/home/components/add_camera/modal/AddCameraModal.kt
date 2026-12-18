@@ -89,7 +89,9 @@ fun AddCameraModal(
             Spacer(Modifier.height(15.dp))
 
             // Choose camera brand
-            ChooseCameraBrandButton()
+            ChooseCameraBrandButton(
+                cameraBrands = listOf()
+            )
         }
     }
 }
